@@ -689,13 +689,18 @@ date,region_code,region_name,lat,lon,production,unit
 2026-06,R30,PADD 3 — Gulf Coast,29.8,-95.4,10271.0,thousand barrels
 2026-06,R40,PADD 4 — Rocky Mountain,43.0,-107.0,1017.0,thousand barrels
 2026-06,R50,PADD 5 — West Coast,37.0,-120.0,700.0,thousand barrels
-2026-07,R10,PADD 1 — East Coast,39.0,-77.0,1622.0,thousand barrels
-2026-07,R20,PADD 2 — Midwest,41.5,-93.0,1818.0,thousand barrels
-2026-07,R30,PADD 3 — Gulf Coast,29.8,-95.4,10341.0,thousand barrels
-2026-07,R40,PADD 4 — Rocky Mountain,43.0,-107.0,1027.0,thousand barrels
-2026-07,R50,PADD 5 — West Coast,37.0,-120.0,707.0,thousand barrels
-2026-08,R10,PADD 1 — East Coast,39.0,-77.0,1561.0,thousand barrels
-2026-08,R20,PADD 2 — Midwest,41.5,-93.0,56353.0,thousand barrels
-2026-08,R30,PADD 3 — Gulf Coast,29.8,-95.4,320263.0,thousand barrels
-2026-08,R40,PADD 4 — Rocky Mountain,43.0,-107.0,32620.0,thousand barrels
-2026-08,R50,PADD 5 — West Coast,37.0,-120.0,22108.0,thousand barrels
+2026-07,R10,PADD 1 — East Coast,39.0,-77.0,1621.0,thousand barrels
+2026-07,R20,PADD 2 — Midwest,41.5,-93.0,1819.0,thousand barrels
+2026-07,R30,PADD 3 — Gulf Coast,29.8,-95.4,10337.0,thousand barrels
+2026-07,R40,PADD 4 — Rocky Mountain,43.0,-107.0,1028.0,thousand barrels
+2026-07,R50,PADD 5 — West Coast,37.0,-120.0,709.0,thousand barrels
+2026-08,R10,PADD 1 — East Coast,39.0,-77.0,1535.0,thousand barrels
+2026-08,R20,PADD 2 — Midwest,41.5,-93.0,1822.0,thousand barrels
+2026-08,R30,PADD 3 — Gulf Coast,29.8,-95.4,10335.0,thousand barrels
+2026-08,R40,PADD 4 — Rocky Mountain,43.0,-107.0,1054.0,thousand barrels
+2026-08,R50,PADD 5 — West Coast,37.0,-120.0,711.0,thousand barrels
+2026-09,R10,PADD 1 — East Coast,39.0,-77.0,1432.0,thousand barrels
+2026-09,R20,PADD 2 — Midwest,41.5,-93.0,55339.0,thousand barrels
+2026-09,R30,PADD 3 — Gulf Coast,29.8,-95.4,309046.0,thousand barrels
+2026-09,R40,PADD 4 — Rocky Mountain,43.0,-107.0,31495.0,thousand barrels
+2026-09,R50,PADD 5 — West Coast,37.0,-120.0,22423.0,thousand barrels
