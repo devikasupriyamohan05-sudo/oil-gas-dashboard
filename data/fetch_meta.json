@@ -1,8 +1,8 @@
 {
-  "fetched_at_utc": "2026-12-08T22:54:58.019397+00:00",
+  "fetched_at_utc": "2026-12-10T02:04:55.015279+00:00",
   "mode": "live",
   "source": "U.S. EIA Open Data API v2",
-  "price_rows": 9031,
+  "price_rows": 9046,
   "production_rows": 1410,
   "commodities": [
     "Brent Crude",
