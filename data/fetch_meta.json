@@ -1,9 +1,9 @@
 {
-  "fetched_at_utc": "2026-12-29T19:30:16.880218+00:00",
-  "mode": "live",
-  "source": "U.S. EIA Open Data API v2",
-  "price_rows": 9076,
-  "production_rows": 1410,
+  "fetched_at_utc": "2026-12-30T23:07:59.210770+00:00",
+  "mode": "demo",
+  "source": "synthetic demo data",
+  "price_rows": 13146,
+  "production_rows": 720,
   "commodities": [
     "Brent Crude",
     "Henry Hub Natural Gas",
