@@ -615,7 +615,7 @@ date,region_code,region_name,lat,lon,production,unit
 2025-03,R40,PADD 4 — Rocky Mountain,43.0,-107.0,1043.0,thousand barrels
 2025-03,R50,PADD 5 — West Coast,37.0,-120.0,741.0,thousand barrels
 2025-04,R10,PADD 1 — East Coast,39.0,-77.0,1552.0,thousand barrels
-2025-04,R20,PADD 2 — Midwest,41.5,-93.0,1831.0,thousand barrels
+2025-04,R20,PADD 2 — Midwest,41.5,-93.0,54944.0,thousand barrels
 2025-04,R30,PADD 3 — Gulf Coast,29.8,-95.4,9904.0,thousand barrels
 2025-04,R40,PADD 4 — Rocky Mountain,43.0,-107.0,1028.0,thousand barrels
 2025-04,R50,PADD 5 — West Coast,37.0,-120.0,743.0,thousand barrels
